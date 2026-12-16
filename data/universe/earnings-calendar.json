@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:29:32.112Z",
-  "count": 4,
+  "generatedAt": "2026-12-16T02:33:57.467Z",
+  "count": 6,
   "dates": {
+    "ANSALAPI": "2026-12-18",
     "COFORGE": "2027-01-22",
     "INDIACEM": "2027-01-16",
+    "INFY": "2027-01-13",
     "OSIAHYPER": "2026-12-16",
     "ULTRACEMCO": "2027-01-18"
   }
