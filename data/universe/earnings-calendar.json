@@ -1,13 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:33:57.467Z",
-  "count": 6,
+  "generatedAt": "2026-12-16T17:29:48.450Z",
+  "count": 10,
   "dates": {
     "ANSALAPI": "2026-12-18",
+    "BOSCHLTD": "2027-02-03",
     "COFORGE": "2027-01-22",
     "INDIACEM": "2027-01-16",
     "INFY": "2027-01-13",
+    "NAGAFERT": "2026-12-19",
     "OSIAHYPER": "2026-12-16",
+    "SWARA": "2026-12-23",
+    "TRAVELPLUS": "2026-12-21",
     "ULTRACEMCO": "2027-01-18"
   }
 }
