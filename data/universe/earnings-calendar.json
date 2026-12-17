@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:29:48.450Z",
+  "generatedAt": "2026-12-17T13:39:54.075Z",
   "count": 10,
   "dates": {
     "ANSALAPI": "2026-12-18",
@@ -8,8 +8,8 @@
     "COFORGE": "2027-01-22",
     "INDIACEM": "2027-01-16",
     "INFY": "2027-01-13",
+    "MASTEK": "2027-01-22",
     "NAGAFERT": "2026-12-19",
-    "OSIAHYPER": "2026-12-16",
     "SWARA": "2026-12-23",
     "TRAVELPLUS": "2026-12-21",
     "ULTRACEMCO": "2027-01-18"
